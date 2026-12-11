@@ -124,5 +124,5 @@ streamlit run app.py
 
 ## 👩‍💻 Authors
 
-Sri Vyshnavi Nuka
+Sri Vyshnavi Nuka,
 Poojitha.P
